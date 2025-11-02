@@ -1,0 +1,259 @@
+@use '../../Sass/abstract/mixin' as *;
+@use '../../Sass/base/typography' as *;
+@use '../../Sass/base/color' as *;
+@use '../../Sass/base/animations' as *;
+@use '../../Sass/components/input.' as *;
+@use '../../Sass/components/button' as *;
+.top {
+  background-color: $primary-color;
+  width: 100%;
+  .contain {
+    width: 90%;
+    margin: 0 auto;
+    @include flex;
+    .message {
+      width: 70%;
+      background-color: $secondary-color;
+      padding: 1rem 5rem 1rem 2rem;
+      clip-path: polygon(0 0, 100% 0%, 96% 100%, 0% 100%);
+      overflow: hidden;
+
+      // padding-right: 10rem;
+
+      div {
+        @include flex(row, center, flex-start, 5rem);
+        animation: bringIn 2s linear 0.5s;
+        transform: translateX(110%);
+
+        h2 {
+          font-size: 4rem;
+          letter-spacing: 1.2px;
+          text-transform: uppercase;
+          font-weight: 900;
+          color: $color;
+        }
+        p {
+          padding: 0.5rem 1rem;
+          // border-radius: 10px;
+          font-size: $font-h;
+          @include flex;
+          color: black;
+          background-color: $color;
+          clip-path: polygon(0 0, 100% 0%, 97% 100%, 0% 100%);
+
+          span {
+            font-weight: bold;
+            font-size: $font-b;
+          }
+        }
+      }
+    }
+    @include opacity;
+    @include bringIn;
+    p {
+      @include flex(column, flex-start, center, 0.5rem);
+      color: $color;
+      font-size: $font-m;
+      font-weight: bold;
+      text-transform: lowercase;
+      animation: opacit 3s linear;
+      .no {
+        font-size: $font-h;
+      }
+    }
+  }
+}
+
+.bar {
+  width: 100%;
+  background-color: $b-silver;
+  @include flex(row, center, center);
+  .content {
+    width: 90%;
+    @include flex(row, center, flex-start, 5rem);
+    padding: $pad-input;
+    p {
+      width: 60%;
+      font-size: $font-sm;
+      // color: $color;
+      @include flex(row, center, flex-start);
+      text-transform: capitalize;
+    }
+    .sell {
+      font-weight: 500;
+      color: $p-orange;
+    }
+    div {
+      @include flex(row, center, flex-start, 5rem);
+      p {
+        gap: 0.2rem;
+        text-transform: uppercase;
+        font-weight: 900;
+        color: $c-opac;
+      }
+      .jumia {
+        color: black;
+      }
+    }
+  }
+}
+
+.container {
+  width: 100%;
+  background-color: $color;
+  padding: $pad-input;
+  @include flex(row, center, center);
+  .head {
+    width: 90%;
+    @include flex(row, center, space-between);
+    .naming {
+      text-transform: uppercase;
+      @include flex(row, center, flex-start, 2rem);
+      gap: 0.5rem;
+
+      svg {
+        display: inline-block;
+        @include font($font-m);
+        margin-right: 2rem;
+        cursor: pointer;
+        transition: all 0.4s;
+        &:hover {
+          color: $p-orange;
+        }
+      }
+      .text {
+        font-size: $font-h;
+        font-weight: bolder;
+        font-family: 'Germania One', system-ui;
+        font-weight: 400;
+        font-style: normal;
+      }
+      .icon {
+        color: $p-orange;
+      }
+    }
+    .accountDot {
+      @include flex(row, center, flex-start, 4rem);
+
+      .account {
+        position: relative;
+        display: block;
+      }
+      .cartCheck {
+        a {
+          position: relative;
+
+          .span {
+            position: absolute;
+            top: -10%;
+            left: 30%;
+            color: $bg-white;
+            @include font($font-ss, 0.8);
+            padding: $pad-s;
+            background-color: $p-orange;
+            opacity: 1;
+            border-radius: 50%;
+          }
+        }
+      }
+      .actions {
+        @include flex(column, center, center);
+
+        padding: $pad-s;
+        border-radius: 5px;
+
+        p {
+          .icon {
+          }
+
+          @include flex(row, center, flex-start, 1rem);
+          font-size: $font-m;
+          .account {
+            font-size: 1.5rem;
+            text-transform: capitalize;
+            font-weight: bold;
+            color: rgba(0, 0, 0, 0.6);
+          }
+          .down {
+            font-size: 1.2rem;
+          }
+          &:hover {
+            color: $p-orange;
+            cursor: pointer;
+          }
+        }
+      }
+    }
+    // div {
+    //   flex-direction: column;
+    // }
+  }
+}
+
+.landingBoard {
+  position: relative;
+  .land {
+    position: absolute;
+    top: 10%;
+    width: 100%;
+  }
+}
+// .dropdown {
+//   position: absolute;
+//   top: 120%;
+//   left: 50%;
+//   transform: translateX(-50%);
+//   z-index: 10;
+//   width: 150%;
+//   @include flex(column, flex-start, flex-start, 2rem);
+//   background-color: $color;
+//   box-shadow: 1px 5px 20px rgba(0, 0, 0, 0.3);
+//   padding: $pad;
+//   button {
+//     width: 100%;
+//     @include button;
+//     @include flex(row, center, center, 0.5rem);
+//     cursor: pointer;
+//     svg {
+//       font-size: 2rem;
+//       // color: rgba(0, 128, 0, 0.404);
+//     }
+//     span {
+//       @include font($font-sm, 0.8);
+//     }
+//   }
+//   p {
+//     width: 100%;
+//     @include flex(row, center, flex-start, 1rem);
+//     @include font($font-sm, 0.8);
+//     text-transform: capitalize;
+//     padding: $pad-s;
+//     transition: all 0.5s;
+//     cursor: pointer;
+//     border-radius: 2px;
+//     svg {
+//       font-size: 2rem;
+//     }
+//     & span {
+//       @include font($font-sm, 0.8);
+//     }
+//     &:hover {
+//       background-color: silver;
+//       & span {
+//         transform: scale(1.1);
+//       }
+//     }
+//   }
+// }
+
+.arrow {
+  position: absolute;
+  display: block;
+  width: 5rem;
+  height: 5rem;
+  background-color: $p-orange;
+  top: 90%;
+  left: -9%;
+  // clip-path: polygon(0 100%, 50% 100%, 100% 100%);
+  clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+}

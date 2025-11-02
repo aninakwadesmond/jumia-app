@@ -1,0 +1,123 @@
+@use '../../Sass/abstract/mixin' as *;
+@use '../../Sass/base/typography' as *;
+@use '../../Sass/base/color' as *;
+@use '../../Sass/components/button' as *;
+
+.accountShield {
+  position: relative;
+  height: 100vh;
+}
+.nav {
+  width: 100%;
+  background-color: $bg-white;
+  .navContainer {
+    width: 95%;
+    margin: 0rem auto;
+    padding: $pad-m 0;
+    @include flex(row, center, space-between);
+    .navContent {
+      @include flex(row, center, flex-start, 3rem);
+      h2 {
+        @include font($font-h, 0.9);
+        text-transform: uppercase;
+        svg {
+          font-size: $font-sm;
+          display: inline-block;
+          padding: $pad-s;
+          border-radius: 50%;
+          background-color: $p-orange;
+          color: $bg-white;
+        }
+      }
+      p {
+        @include flex(row, center, flex-start, 1rem);
+        font-size: $font-m;
+        text-transform: capitalize;
+      }
+    }
+    .row {
+      @include flex(row, center, flex-start, 2rem);
+      p {
+        font-size: $font-m;
+        text-transform: capitalize;
+      }
+    }
+  }
+}
+
+.path {
+  width: 100%;
+  div {
+    width: 90%;
+    margin: 2rem auto;
+    @include flex(row, center, flex-start, 1rem);
+    p {
+      @include font($font-smm, 0.8);
+    }
+  }
+}
+
+.details {
+  width: 100%;
+  @include flex(column, center, center, 2rem);
+  .contained {
+    width: 50%;
+    margin: 4rem auto;
+    @include flex(column, center, center, 1rem);
+    .prev {
+      width: 90%;
+      @include flex(row, center, flex-start);
+      @include font($font-ss, 0.6);
+      text-transform: uppercase;
+    }
+    .mtn {
+      width: 95%;
+      margin: 0 auto;
+      @include flex(row, center, space-between);
+      padding: $pad-m;
+      background-color: $bg-white;
+      border-radius: 5px;
+      box-shadow: -1px 5px 20px rgba(0, 0, 0, 0.2);
+      .pay {
+        font-size: $font-smm;
+        @include flex(row, center, flex-start, 2rem);
+        svg {
+          font-size: 2.5rem;
+        }
+      }
+      button {
+        @include button;
+      }
+    }
+  }
+}
+
+.accountFooter {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translate(-50%);
+  width: 90%;
+  border-top: 1px solid rgba(128, 128, 128, 0.322);
+  margin: 0 auto;
+  padding: $pad-m;
+  @include flex(row, center, space-between);
+  .links {
+    width: 70%;
+    @include flex(row, center, flex-start, 1rem);
+
+    a {
+      display: inline-block;
+      text-transform: uppercase;
+      @include font($font-smm, 0.7);
+      transform: all 0.7s;
+    }
+    a:hover {
+      opacity: 0.9;
+    }
+  }
+  .copy {
+    @include flex(row, center, flex-start, 0.5rem);
+    @include font($font-sm, 0.5);
+  }
+}

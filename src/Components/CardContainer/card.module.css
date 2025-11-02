@@ -1,0 +1,142 @@
+.cardContain {
+  width: 90%;
+  margin: 0 auto;
+  margin-bottom: 3rem;
+  background-color: #eaeaea;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1rem;
+}
+.cardContain .content {
+  width: 100%;
+  margin: 0 auto;
+  background-color: red;
+  border-radius: 5px 5px 0 0;
+}
+.cardContain .content .header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem;
+}
+.cardContain .content .header p {
+  color: #eaeaea;
+  letter-spacing: 1.2px;
+}
+.cardContain .content .header .flash {
+  font-size: 2rem;
+  font-weight: bold;
+  opacity: 0.9;
+  text-transform: capitalize;
+}
+.cardContain .content .header .timer {
+  font-size: 1.4rem;
+  font-weight: bold;
+  opacity: 1rem;
+}
+.cardContain .content .header .all {
+  font-size: 1.4rem;
+  font-weight: bold;
+  opacity: 1rem;
+}
+.cardContain .layout {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1rem;
+  margin: 0;
+  padding: 1rem;
+  height: 100%;
+}
+
+.carding {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: #fff;
+  cursor: pointer;
+  transition: all 0.5s;
+  border-radius: 5px;
+  overflow: hidden;
+}
+.carding:hover {
+  transform: scale(1.015);
+  box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.3);
+}
+.carding .image {
+  width: 100%;
+  height: 70%;
+  position: relative;
+}
+.carding .image img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 5px 5px 0 0;
+  overflow: hidden;
+}
+.carding .image p {
+  position: absolute;
+  top: 10%;
+  right: 2%;
+  padding: 1rem;
+  background-color: #eaeaea;
+  font-size: 1.4rem;
+}
+.carding .text {
+  width: 100%;
+  margin: 0 auto;
+  background-color: #fff;
+  padding: 0 0.3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 0;
+}
+.carding .text .productName {
+  font-size: 1.4rem;
+}
+.carding .text .currentPrice {
+  font-size: 1.4rem;
+  font-weight: bold;
+  opacity: 0.9;
+}
+.carding .text .oldPrice {
+  text-decoration: line-through;
+  font-size: 1.4rem;
+  opacity: 0.6;
+}
+.carding .itemLeft {
+  padding: 0 0.3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.3rem;
+  margin-bottom: 1rem !important;
+}
+.carding .itemLeft p {
+  font-size: 1.4rem;
+}
+.carding .itemLeft div {
+  width: 100%;
+  height: 0.5rem;
+  border-radius: 10px;
+  background-color: #eaeaea;
+}
+.carding .itemLeft div p {
+  width: 70%;
+  height: 0.5rem;
+  border-radius: 10px;
+  background-color: #ff9a00;
+}/*# sourceMappingURL=card.module.css.map */

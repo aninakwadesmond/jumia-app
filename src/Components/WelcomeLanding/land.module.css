@@ -1,0 +1,265 @@
+.container {
+  width: 90%;
+  margin: 0 auto;
+  background-color: #ff9a00;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 3fr 1fr;
+  gap: 2rem;
+}
+.grid .categories div {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: green;
+  border-radius: 5px;
+}
+.grid .categories div p {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1rem;
+  font-size: 1.4rem;
+  font-weight: bold;
+  opacity: 0.6;
+  text-transform: capitalize;
+  padding: 0.5rem;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  background-color: red;
+}
+.image .card {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 4rem;
+}
+.image .card div {
+  width: 50%;
+  height: 100%;
+}
+.image .card .hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  clip-path: polygon(0 0, 100% 0, 90% 100%, 0% 100%);
+  background-color: green;
+  position: relative;
+}
+.image .card .hero div {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 1rem;
+  text-transform: capitalize;
+  padding: 1rem;
+}
+.image .card .hero div h3 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 3rem;
+  font-weight: bold;
+  opacity: 0.7rem;
+  letter-spacing: 1.2px;
+}
+.image .card .hero div .but {
+  border-radius: 20px;
+  font-size: 1.5rem;
+  padding: 1rem;
+  background-color: #739ec9;
+  color: white;
+  font-weight: bold;
+}
+.image .card .hero div .text {
+  text-transform: capitalize;
+  word-spacing: 5px;
+  font-size: 3rem;
+  position: absolute;
+  bottom: 10%;
+  left: 5%;
+}
+.image .card .imageSection {
+  position: relative;
+}
+.image .card .imageSection div {
+  width: 100%;
+}
+.image .card .imageSection div img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.image .card .imageSection button {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.5rem;
+  padding: 1rem;
+  background-color: #ff9a00;
+  color: #eaeaea;
+  font-weight: bold;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.3);
+  border-radius: 0;
+}
+
+.others {
+  background-color: pink;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 2rem;
+}
+.others .box1,
+.others .box2 {
+  width: 100%;
+  height: 45%;
+  background-color: yellow;
+}
+.others .box2 {
+  border-radius: 5px;
+  background-color: red;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+.others .box2 .content {
+  margin: 0 auto;
+}
+.others .box2 .content div {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+.others .box2 .content div p {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.2rem;
+}
+.others .box2 .content div p span {
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-align: center;
+}
+.others .box2 .content div .pad {
+  border-radius: 20px;
+  font-size: 1.5rem;
+  padding: 1rem;
+  background-color: #739ec9;
+  color: white;
+  font-weight: bold;
+}
+.others .box2 .content div .plane {
+  animation: bringIn 2s linear infinite reverse;
+}
+@keyframes bringIn {
+  0% {
+    transform: translateX(100%);
+  }
+  10% {
+    transform: translateX(90%);
+  }
+  20% {
+    transform: translateX(80%);
+  }
+  30% {
+    transform: translateX(70%);
+  }
+  40% {
+    transform: translateX(60%);
+  }
+  50% {
+    transform: translateX(50%);
+  }
+  60% {
+    transform: translateX(40%);
+  }
+  70% {
+    transform: translateX(30%);
+  }
+  80% {
+    transform: translateX(20%);
+  }
+  90% {
+    transform: translateX(10%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+.box1 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 2rem;
+  border-radius: 5px;
+}
+.box1 .about {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+.box1 .about .content {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1.5rem;
+}
+.box1 .about .content p {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.2rem;
+}
+.box1 .about .content p span {
+  font-size: 1.1rem;
+}
+.box1 .about .content p .header {
+  font-size: 1.4rem;
+  font-weight: bold;
+  text-transform: capitalize;
+}/*# sourceMappingURL=land.module.css.map */

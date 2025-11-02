@@ -1,0 +1,53 @@
+@use '../base/color' as *;
+@use '../base/typography' as *;
+@use '../abstract/mixin' as *;
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Comfortaa:wght@300..700&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Karla:ital,wght@0,200..800;1,200..800&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Germania+One&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  text-decoration: none;
+  font-family: 'Ubuntu', sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+a {
+  color: black;
+  display: inline-block;
+  width: 100%;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  width: 100vw;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background-color: $color-bg;
+}
+.swiper-button-next,
+.swiper-button-prev {
+  @include font($font-ssm, 0.9);
+  font-size: $font-sm !important;
+  padding: $pad-s;
+  color: $p-orange-tint;
+  border-radius: 50%;
+  cursor: pointer;
+  &:hover {
+    background-color: $color;
+  }
+}
+.swiper-pagination-bullet {
+  color: $color !important;
+}
+:root {
+  // --swiper-theme-color: $bg-white !important;
+  cursor: pointer;
+}

@@ -1,0 +1,37 @@
+@use '../../Sass/abstract/mixin' as *;
+@use '../../Sass/base/typography' as *;
+@use '../../Sass/base/color' as *;
+
+.about {
+  width: 90%;
+  margin: 0 auto;
+  background: $color;
+  border-radius: 5px;
+  .sections {
+    width: 95%;
+    margin: 2rem auto;
+    @include flex(column, flex-start, flex-start, 2rem);
+    .section {
+      @include flex(column, flex-start, flex-start, 1rem);
+      h2 {
+        @include font($font-h, 0.8);
+      }
+      margin-bottom: 5rem;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+      padding-bottom: 5rem;
+      font-size: $font-ss;
+    }
+    .faq {
+      border: none;
+      padding-bottom: 0;
+      margin-bottom: 0;
+      p {
+        @include flex(column, flex-start, flex-start, 1rem);
+        margin-bottom: 2rem;
+        .question {
+          @include font($font-sm, 0.8);
+        }
+      }
+    }
+  }
+}

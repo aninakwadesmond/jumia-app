@@ -1,0 +1,224 @@
+@use '../../Sass/abstract/mixin' as *;
+@use '../../Sass/base/color' as *;
+@use '../../Sass/base/typography' as *;
+@use '../../Sass/components/button' as *;
+.container {
+  width: 100%;
+  @include flex(column, center, center);
+
+  .cart {
+    width: 90%;
+    margin: 3rem auto;
+    .contain {
+      width: 100%;
+      // @include grid(2rem, 3fr 1fr);
+      @include flex(row, center, flex-start, 2rem);
+      .cartContainer {
+        width: 65%;
+        @include flex(column, flex-start, flex-start, 2rem);
+        border-radius: 5px;
+        background-color: $color;
+        & > *:not(:last-child) {
+          border-bottom: 1px solid grey;
+        }
+
+        h2 {
+          width: 100%;
+          text-transform: capitalize;
+          @include font($font-mh, 0.9);
+          padding: $pad;
+          border-bottom: 1px solid grey;
+        }
+        .info {
+          width: 100%;
+          // @include flex(row, center, space-between);
+          @include flex(column, flex-start, flex-start, 1rem);
+          padding: 0 1rem 2rem 1rem;
+          margin-bottom: 1rem;
+        }
+        .data {
+          width: 100%;
+          // @include flex(column, flex-start, flex-start, 0.5rem);
+          // background-color: red;
+          @include flex(row, center, space-between);
+          .dataImageData {
+            width: 100%;
+            @include flex(row, center, flex-start, 2rem);
+            p {
+              width: 20%;
+              img {
+                @include fill();
+              }
+            }
+            .text {
+              width: 100%;
+              @include flex(column, flex-start, flex-start, 0.5rem);
+              h4 {
+                @include font($font-sm, 0.9);
+              }
+              p {
+                width: 100%;
+                @include font($font-ss, 0.7);
+                .span {
+                  opacity: 0.5;
+                }
+              }
+              div {
+                p {
+                  opacity: 0.5;
+                }
+              }
+            }
+          }
+        }
+        .notLink {
+          // background-color: green;
+          width: 100%;
+          @include flex(row, center, space-between);
+          .remove {
+            color: $p-orange;
+            @include flex(row, center, flex-start, 1rem);
+            span {
+              text-transform: capitalize;
+              @include font($font-sm, 0.8);
+            }
+          }
+        }
+        .pricing {
+          width: 30%;
+          @include flex(column, flex-start, flex-end);
+          .price {
+            @include flex(column, flex-start, flex-start, 1rem);
+            .currentPrice {
+              @include flex(row, center, flex-start, 0.5rem);
+              span {
+                @include font($font-m);
+              }
+            }
+            .discount {
+              @include flex(row, center, flex-start, 2rem);
+              .prevPrice {
+                @include flex(row, center, flex-start, 0.5rem);
+                span {
+                  @include font($font-sm, 0.8);
+                  font-weight: lighter;
+
+                  text-decoration: line-through;
+                }
+              }
+              .percentage {
+                padding: $pad-s;
+                background-color: rgba(255, 192, 203, 0.432);
+                @include font($font-sm, 0.6);
+                color: $p-orange;
+              }
+            }
+            // .count {
+            //   width: 100%;
+            //   @include flex(row, center, flex-start, 2rem);
+            //   button {
+            //     @include button;
+            //     cursor: pointer;
+            //   }
+            //   span {
+            //     @include font($font-sm, 0.9);
+            //   }
+            // }
+          }
+        }
+      }
+      .stripe {
+        width: 30%;
+        align-self: baseline;
+        // background-color: $color;
+        border-radius: 5px;
+        @include flex(column, flex-start, flex-start, 2rem);
+        .cont {
+          background-color: $color;
+        }
+
+        .summary {
+          width: 100%;
+          @include flex(column, flex-start, flex-start, 1rem);
+          h3 {
+            width: 100%;
+            @include font($font-sm, 0.7);
+            border-bottom: 1px solid grey;
+            padding: $pad;
+
+            // background-color: red;
+          }
+          .subTotal {
+            width: 100%;
+            @include flex(column, flex-start, flex-start, 2rem);
+            padding: $pad;
+            .amount {
+              width: 100%;
+              @include flex(row, center, space-between);
+
+              text-transform: capitalize;
+              & span:first-child {
+                @include font($font-sm, 0.7);
+              }
+              & span:last-child {
+                @include font($font-m, 0.8);
+              }
+            }
+            .free {
+              @include font($font-ss, 0.6);
+            }
+          }
+        }
+        .tip {
+          padding: $pad;
+          margin: 0 auto;
+          .border {
+            box-shadow: 2px 10px 20px rgba(0, 0, 0, 0.2);
+            // padding: $pad;
+            .pad {
+              @include font($font-sm, 0.7);
+              text-transform: capitalize;
+              background-color: rgba(81, 136, 81, 0.288);
+              padding: $pad-s;
+            }
+            .express {
+              padding: $pad-s;
+              @include flex(column, flex-start, flex-start, 1rem);
+              & p:first-child {
+                text-transform: uppercase;
+                @include font($font-sm, 0.8);
+                span {
+                  @include font($font-sm, 0.8);
+                  color: $p-orange;
+                }
+              }
+              & p {
+                text-transform: capitalize;
+                @include font($font-ssm, 0.8);
+              }
+              button {
+                @include button;
+              }
+            }
+          }
+        }
+        .return {
+          background-color: $color;
+          width: 80%;
+          padding: $pad;
+          border-radius: 5px;
+          @include flex(column, flex-start, flex-start, 1rem);
+          h2 {
+            @include font($font-sm, 0.7);
+          }
+          p {
+            @include font($font-s, 0.5);
+            span {
+              color: rgba(0, 0, 255, 0.671);
+            }
+          }
+        }
+      }
+    }
+  }
+}

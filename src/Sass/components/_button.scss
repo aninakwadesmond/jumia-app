@@ -1,0 +1,41 @@
+@use '../base/typography' as *;
+@use '../base/color' as *;
+@use '../abstract/mixin' as *;
+
+@mixin generalButton() {
+  border: none;
+  border-radius: 5px;
+  font-size: $font-input;
+  padding: $pad;
+}
+@mixin button {
+  @include generalButton();
+  background-color: $p-orange;
+  color: $color;
+  font-weight: bold;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+}
+
+@mixin padbut($bgColor: blue, $color: white) {
+  border-radius: 20px;
+  font-size: $font-input;
+  padding: $pad;
+  background-color: $bgColor;
+  color: $color;
+  font-weight: bold;
+}
+
+@mixin buttonSetting {
+  @include generalButton();
+  cursor: pointer;
+}
+
+@mixin buttonLight() {
+  padding: $pad-s;
+  @include buttonSetting;
+  @include font($font-sm, 0.8);
+  color: $p-orange;
+  background-color: $bg-white;
+  @content;
+}

@@ -1,0 +1,235 @@
+.top {
+  background-color: rgba(115, 158, 201, 0.6705882353);
+  width: 100%;
+}
+.top .contain {
+  width: 90%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1rem;
+}
+.top .contain .message {
+  width: 70%;
+  background-color: #476eae;
+  padding: 1rem 5rem 1rem 2rem;
+  clip-path: polygon(0 0, 100% 0%, 96% 100%, 0% 100%);
+  overflow: hidden;
+}
+.top .contain .message div {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 5rem;
+  animation: bringIn 2s linear 0.5s;
+  transform: translateX(110%);
+}
+.top .contain .message div h2 {
+  font-size: 4rem;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  font-weight: 900;
+  color: #eaeaea;
+}
+.top .contain .message div p {
+  padding: 0.5rem 1rem;
+  font-size: 3rem;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1rem;
+  color: black;
+  background-color: #eaeaea;
+  clip-path: polygon(0 0, 100% 0%, 97% 100%, 0% 100%);
+}
+.top .contain .message div p span {
+  font-weight: bold;
+  font-size: 4rem;
+}
+@keyframes opacit {
+  0% {
+    opacity: 0;
+  }
+  50% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes bringIn {
+  0% {
+    transform: translateX(100%);
+  }
+  10% {
+    transform: translateX(90%);
+  }
+  20% {
+    transform: translateX(80%);
+  }
+  30% {
+    transform: translateX(70%);
+  }
+  40% {
+    transform: translateX(60%);
+  }
+  50% {
+    transform: translateX(50%);
+  }
+  60% {
+    transform: translateX(40%);
+  }
+  70% {
+    transform: translateX(30%);
+  }
+  80% {
+    transform: translateX(20%);
+  }
+  90% {
+    transform: translateX(10%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+.top .contain p {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.5rem;
+  color: #eaeaea;
+  font-size: 2rem;
+  font-weight: bold;
+  text-transform: lowercase;
+  animation: opacit 3s linear;
+}
+.top .contain p .no {
+  font-size: 3rem;
+}
+
+.bar {
+  width: 100%;
+  background-color: rgba(235, 235, 235, 0.7882352941);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+.bar .content {
+  width: 90%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 5rem;
+  padding: 1rem 0;
+}
+.bar .content p {
+  width: 60%;
+  font-size: 1.4rem;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1rem;
+  text-transform: capitalize;
+}
+.bar .content .sell {
+  font-weight: 500;
+  color: #ff9a00;
+}
+.bar .content div {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 5rem;
+}
+.bar .content div p {
+  gap: 0.2rem;
+  text-transform: uppercase;
+  font-weight: 900;
+  color: rgba(109, 105, 105, 0.5803921569);
+}
+.bar .content div .jumia {
+  color: black;
+}
+
+.container {
+  width: 100%;
+  background-color: #eaeaea;
+  padding: 1rem 0;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+.container .head {
+  width: 90%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.container .head .naming {
+  text-transform: uppercase;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 2rem;
+  gap: 0.5rem;
+}
+.container .head .naming .text {
+  font-size: 3rem;
+  font-weight: bolder;
+  font-family: "Germania One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+.container .head .naming .icon {
+  color: #ff9a00;
+}
+.container .head div {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 4rem;
+}
+.container .head div .actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+.container .head div .actions p {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1rem;
+  font-size: 2rem;
+}
+.container .head div .actions p .account {
+  font-size: 1.5rem;
+  text-transform: capitalize;
+  font-weight: bold;
+  color: rgba(0, 0, 0, 0.6);
+}
+.container .head div .actions p .down {
+  font-size: 1rem;
+}
+.container .head div .actions p:hover {
+  color: #ff9a00;
+  cursor: pointer;
+}/*# sourceMappingURL=root.module.css.map */

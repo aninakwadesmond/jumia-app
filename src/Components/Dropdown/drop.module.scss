@@ -1,0 +1,55 @@
+@use '../../Sass/abstract/mixin' as *;
+@use '../../Sass/base/typography' as *;
+@use '../../Sass/base/color' as *;
+@use '../../Sass/components/button' as *;
+
+.dropdown {
+  position: absolute;
+  top: 120%;
+
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  width: 150%;
+  @include flex(column, flex-start, flex-start, 2rem);
+  background-color: $color;
+  box-shadow: 1px 5px 20px rgba(0, 0, 0, 0.3);
+  padding: $pad;
+  flex-direction: column;
+
+  button {
+    width: 100%;
+    @include button;
+    @include flex(row, center, center, 0.5rem);
+    cursor: pointer;
+    svg {
+      font-size: 2rem;
+      // color: rgba(0, 128, 0, 0.404);
+    }
+    span {
+      @include font($font-sm, 0.8);
+    }
+  }
+  p {
+    width: 100%;
+    @include flex(row, center, flex-start, 1rem);
+    @include font($font-sm, 0.8);
+    text-transform: capitalize;
+    padding: $pad-s;
+    transition: all 0.5s;
+    cursor: pointer;
+    border-radius: 2px;
+    svg {
+      font-size: 2rem;
+    }
+    & span {
+      @include font($font-sm, 0.8);
+    }
+    &:hover {
+      background-color: silver;
+      & span {
+        transform: scale(1.1);
+      }
+    }
+  }
+}

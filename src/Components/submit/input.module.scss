@@ -1,0 +1,35 @@
+@use '../../Sass/abstract/mixin' as *;
+@use '../../Sass/base/typography' as *;
+@use '../../Sass/base/color' as *;
+@use '../../Sass/base/animations' as *;
+@use '../../Sass/components/input.' as *;
+@use '../../Sass/components/button' as *;
+.input {
+  width: 50%;
+  @include flex(row, center, flex-start, 2rem);
+  p {
+    position: relative;
+    width: 70%;
+    @include flex(row, center, flex-start);
+    input {
+      width: 100%;
+      @include Input();
+      padding-left: 4rem;
+      font-size: $font-input;
+
+      &::placeholder {
+        font-size: $font-input;
+      }
+    }
+    svg {
+      color: $c-opac;
+      position: absolute;
+      top: 50%;
+      left: 2%;
+      transform: translateY(-50%);
+    }
+  }
+  button {
+    @include button();
+  }
+}

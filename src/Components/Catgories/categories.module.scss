@@ -1,0 +1,35 @@
+@use '../../Sass/abstract/mixin' as *;
+@use '../../Sass/base/color' as *;
+@use '../../Sass/base/typography' as *;
+
+.categories {
+  div {
+    width: 100%;
+    @include flex(column, flex-start, center, 0.5rem);
+    background-color: $color;
+    border-radius: 5px;
+    p {
+      @include flex(row, center, flex-start, 1rem);
+      font-size: $font-sm;
+      font-weight: bold;
+      opacity: 0.6;
+      text-transform: capitalize;
+      padding: $pad-s;
+      cursor: pointer;
+      transition: all 0.5s;
+      &:hover {
+        opacity: 0.8;
+      }
+    }
+  }
+}
+
+.absolute {
+  position: absolute;
+  top: 130%;
+  width: 110%;
+  z-index: 5;
+  left: -9%;
+  @include flex(column, flex-start, flex-start, 2rem);
+  box-shadow: 1px 5px 20px rgba(0, 0, 0, 0.2);
+}

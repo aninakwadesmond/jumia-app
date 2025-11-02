@@ -1,0 +1,200 @@
+@use '.../../../../Sass/base/color' as *;
+@use '.../../../../Sass/abstract/mixin' as *;
+@use '.../../../../Sass/base/typography' as *;
+.footer {
+  width: 100%;
+  background-color: $f-bg;
+  .content {
+    width: 90%;
+    margin: 0rem auto;
+    padding: $pad;
+    @include grid(1rem, 1fr 2fr 1fr);
+    .companyName {
+      @include flex(row, center, flex-start, 1rem);
+      h1 {
+        @include font($font-b, 0.9);
+        color: $color;
+      }
+      svg {
+        color: $p-orange;
+      }
+    }
+    .details {
+      width: 100%;
+      color: $color;
+      @include flex(column, flex-start, flex-start, 1rem);
+      h4 {
+        text-transform: uppercase;
+        @include font($font-sm, 0.9);
+      }
+      p {
+        @include font($font-ssm, 0.9);
+        letter-spacing: 1.1px;
+      }
+      .check {
+        @include flex(row, center, flex-start, 1rem);
+        input[type='checkbox'] {
+          padding: 2rem;
+          width: 2rem;
+          height: 2rem;
+          position: relative;
+        }
+        input[type='checkbox']:checked {
+          accent-color: $p-orange;
+        }
+        input[type='checkbox']:checked:after {
+          content: '';
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          transform: translate(-50%, -50%);
+          width: 100%;
+          height: 100%;
+          border-radius: 50%;
+          background-color: $p-orange-tint;
+          z-index: -1;
+          padding: 0.6rem;
+        }
+        p {
+          @include flex(column, flex-start, center, 0.5rem);
+        }
+      }
+    }
+    .more {
+      @include flex(column, flex-start, center 2rem);
+      .app {
+        @include flex(row, center, flex-start, 1rem);
+        span {
+          svg {
+            color: $p-orange;
+          }
+        }
+        p {
+          @include flex(column, flex-start, flex-start, 0.2rem);
+          .text {
+            text-transform: uppercase;
+            @include font($font-sm, 0.8);
+            color: $color;
+          }
+          .message {
+            @include font($font-ssm, 0.8);
+            color: $color;
+            letter-spacing: 1.1px;
+          }
+        }
+      }
+      .apple {
+        width: 100%;
+        @include flex(row, center, flex-start, 2rem);
+        div {
+          width: 50%;
+          @include font($font-s, 0.8);
+          color: $color;
+          @include flex(row, center, flex-start, 1rem);
+          p {
+            @include flex(column, flex-start, center, 0.2rem);
+            span {
+              text-transform: capitalize;
+              @include font($font-sm, 0.9);
+            }
+            .topic {
+              text-transform: uppercase;
+              @include font($font-s, 0.8);
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.footInfo {
+  width: 100%;
+  background-color: $f-bg-tint;
+  .container {
+    width: 90%;
+    margin: 0 auto;
+    padding: $pad;
+  }
+  .layer {
+    width: 100%;
+    @include grid(2rem, repeat(4, 1fr));
+    .help {
+      @include flex(column, flex-start, flex-start, 3rem);
+      div {
+        @include flex(column, flex-start, center);
+        h3 {
+          @include font($font-sm, 0.9);
+          text-transform: uppercase;
+          margin-bottom: 0.5rem;
+          color: $color;
+        }
+        span {
+          font-size: $font-ss;
+          letter-spacing: 1.1px;
+          color: $color;
+          cursor: pointer;
+          &:hover {
+            text-decoration: underline;
+          }
+        }
+      }
+    }
+    div {
+      @include flex(column, flex-start, flex-start);
+      h3 {
+        @include font($font-sm, 0.9);
+        text-transform: uppercase;
+        margin-bottom: 0.5rem;
+        color: $color;
+      }
+      span {
+        font-size: $font-ss;
+        letter-spacing: 1.1px;
+        color: $color;
+        cursor: pointer;
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+    }
+  }
+}
+
+.social {
+  width: 90%;
+  margin: 3rem auto 0 auto;
+  @include flex(column, flex-start, flex-start, 3rem);
+  div {
+    @include flex(row, center, flex-start, 5rem);
+    color: $color;
+    div {
+      @include flex(column, flex-start, flex-start, 2rem);
+      h2 {
+        @include font($font-sm, 0.9);
+        text-transform: uppercase;
+        letter-spacing: 1.1px;
+      }
+      p {
+        @include flex(row, center, flex-start, 1.2rem);
+      }
+    }
+  }
+  .method {
+    width: 100%;
+    margin: 0 auto;
+    border-top: 2px solid rgba(0, 0, 0, 0.493);
+    @include flex(row, center, center, 3rem);
+    padding: $pad;
+    span {
+      color: $color;
+      text-transform: uppercase;
+      @include font($font-sm, 0.9);
+      letter-spacing: 1.1px;
+      @include flex(row, center, flex-start, 0.4rem);
+    }
+    .pay {
+      font-weight: 300;
+    }
+  }
+}

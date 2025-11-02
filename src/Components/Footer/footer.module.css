@@ -1,0 +1,287 @@
+.footer {
+  width: 100%;
+  background-color: #1a1a1d;
+}
+.footer .content {
+  width: 90%;
+  margin: 0rem auto;
+  padding: 1rem;
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 1rem;
+}
+.footer .content .companyName {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1rem;
+}
+.footer .content .companyName h1 {
+  font-size: 4rem;
+  font-weight: bold;
+  opacity: 0.9;
+  color: #eaeaea;
+}
+.footer .content .companyName svg {
+  color: #ff9a00;
+}
+.footer .content .details {
+  width: 100%;
+  color: #eaeaea;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 1rem;
+}
+.footer .content .details h4 {
+  text-transform: uppercase;
+  font-size: 1.4rem;
+  font-weight: bold;
+  opacity: 0.9;
+}
+.footer .content .details p {
+  font-size: 1.1rem;
+  font-weight: bold;
+  opacity: 0.9;
+  letter-spacing: 1.1px;
+}
+.footer .content .details .check {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1rem;
+}
+.footer .content .details .check input[type=checkbox] {
+  padding: 2rem;
+  width: 2rem;
+  height: 2rem;
+  position: relative;
+}
+.footer .content .details .check input[type=checkbox]:checked {
+  accent-color: #ff9a00;
+}
+.footer .content .details .check input[type=checkbox]:checked:after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: #ffd93d;
+  z-index: -1;
+  padding: 0.6rem;
+}
+.footer .content .details .check p {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.5rem;
+}
+.footer .content .more {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center 2rem;
+  gap: 1rem;
+}
+.footer .content .more .app {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1rem;
+}
+.footer .content .more .app span svg {
+  color: #ff9a00;
+}
+.footer .content .more .app p {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 0.2rem;
+}
+.footer .content .more .app p .text {
+  text-transform: uppercase;
+  font-size: 1.4rem;
+  font-weight: bold;
+  opacity: 0.8;
+  color: #eaeaea;
+}
+.footer .content .more .app p .message {
+  font-size: 1.1rem;
+  font-weight: bold;
+  opacity: 0.8;
+  color: #eaeaea;
+  letter-spacing: 1.1px;
+}
+.footer .content .more .apple {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 2rem;
+}
+.footer .content .more .apple div {
+  width: 50%;
+  font-size: 1rem;
+  font-weight: bold;
+  opacity: 0.8;
+  color: #eaeaea;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1rem;
+}
+.footer .content .more .apple div p {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.2rem;
+}
+.footer .content .more .apple div p span {
+  text-transform: capitalize;
+  font-size: 1.4rem;
+  font-weight: bold;
+  opacity: 0.9;
+}
+.footer .content .more .apple div p .topic {
+  text-transform: uppercase;
+  font-size: 1rem;
+  font-weight: bold;
+  opacity: 0.8;
+}
+
+.footInfo {
+  width: 100%;
+  background-color: #57564f;
+}
+.footInfo .container {
+  width: 90%;
+  margin: 0 auto;
+  padding: 1rem;
+}
+.footInfo .layer {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+.footInfo .layer .help {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 3rem;
+}
+.footInfo .layer .help div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 1rem;
+}
+.footInfo .layer .help div h3 {
+  font-size: 1.4rem;
+  font-weight: bold;
+  opacity: 0.9;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+  color: #eaeaea;
+}
+.footInfo .layer .help div span {
+  font-size: 1.2rem;
+  letter-spacing: 1.1px;
+  color: #eaeaea;
+  cursor: pointer;
+}
+.footInfo .layer .help div span:hover {
+  text-decoration: underline;
+}
+.footInfo .layer div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 1rem;
+}
+.footInfo .layer div h3 {
+  font-size: 1.4rem;
+  font-weight: bold;
+  opacity: 0.9;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+  color: #eaeaea;
+}
+.footInfo .layer div span {
+  font-size: 1.2rem;
+  letter-spacing: 1.1px;
+  color: #eaeaea;
+  cursor: pointer;
+}
+.footInfo .layer div span:hover {
+  text-decoration: underline;
+}
+
+.social {
+  width: 90%;
+  margin: 3rem auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 5rem;
+}
+.social div {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 5rem;
+  color: #eaeaea;
+}
+.social div div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 2rem;
+}
+.social div div h2 {
+  font-size: 1.4rem;
+  font-weight: bold;
+  opacity: 0.9;
+  text-transform: uppercase;
+  letter-spacing: 1.1px;
+}
+.social .method {
+  width: 100%;
+  margin: 0 auto;
+  border-top: 2px solid rgba(0, 0, 0, 0.493);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  padding: 1rem;
+}
+.social .method span {
+  color: #eaeaea;
+  text-transform: uppercase;
+  font-size: 1.4rem;
+  font-weight: bold;
+  opacity: 0.9;
+  letter-spacing: 1.1px;
+}
+.social .method span .pay {
+  font-weight: lighter;
+}/*# sourceMappingURL=footer.module.css.map */

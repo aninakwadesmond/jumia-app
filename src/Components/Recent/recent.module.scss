@@ -1,0 +1,10 @@
+@use '../../Sass/abstract/mixin' as *;
+
+.layout {
+  width: 100%;
+  @include flex(column, flex-start, flex-start, 4rem);
+
+  .content {
+    @include flex(column, flex-start, flex-start, 2rem);
+  }
+}

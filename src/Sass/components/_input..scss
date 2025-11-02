@@ -1,0 +1,9 @@
+@use '../base/color' as *;
+@use '../base/typography' as *;
+
+@mixin Input {
+  padding: $pad-input;
+  border-radius: 5px;
+  border: 1px solid black;
+  background: none;
+}

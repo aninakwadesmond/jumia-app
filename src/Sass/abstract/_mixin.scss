@@ -1,0 +1,58 @@
+@use '../base/typography' as *;
+@use '../base/color' as *;
+
+@mixin flex($d: row, $a: center, $j: flex-start, $g: 1rem) {
+  display: flex;
+  flex-direction: $d;
+  align-items: $a;
+  justify-content: $j;
+  gap: $g;
+}
+
+@mixin grid($gap: 1rem, $column: 1fr 3fr 1fr) {
+  display: grid;
+  grid-template-columns: $column;
+  gap: $gap;
+}
+
+@mixin fitImage() {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@mixin font($s: 1rem, $o: 1rem) {
+  font-size: $s;
+  font-weight: bold;
+  opacity: $o;
+}
+
+@mixin fill($c: 100%, $h: 100%) {
+  width: $c;
+  height: $h;
+}
+
+@mixin more() {
+  color: rgb(56, 56, 241);
+  font-size: $font-ssm;
+}
+
+@mixin widthFull() {
+  width: 100%;
+  background-color: $bg-white;
+  border-radius: 6px;
+}
+
+@mixin widthRelative() {
+  width: 100%;
+  position: relative;
+}
+
+@mixin absoluteText() {
+  position: absolute;
+  top: 50%;
+  right: 2%;
+  transform: translateY(-50%);
+  font-size: $font-smm;
+  cursor: pointer;
+}

@@ -1,0 +1,925 @@
+@use '../../Sass/abstract/mixin' as *;
+@use '../../Sass/base/color' as *;
+@use '../../Sass/base/typography' as *;
+@use '../../Sass/components/button' as *;
+@use '../../Sass/components/input.' as *;
+
+.accounting {
+  width: 100%;
+  @include flex(column, flex-start, flex-start, 2rem);
+}
+.container {
+  width: 90%;
+  margin: 2rem auto;
+  .side {
+    width: 100%;
+    // @include flex(row, flex-start, flex-start, 3rem);
+    @include grid(3rem, 1fr 3fr);
+  }
+  .sidebar {
+    // width: 30%;
+    height: fit-content;
+    width: 100%;
+    background-color: $bg-white;
+    border-radius: 5px;
+    overflow: hidden;
+    .content {
+      // width: 90%;
+      // margin: 1rem auto;
+      @include flex(column, flex-start, flex-start, 1rem);
+      div {
+        width: 100%;
+        @include flex(column, flex-start, flex-start, 0);
+        p {
+          width: 100%;
+          padding: $pad;
+          text-transform: capitalize;
+          @include flex(row, center, flex-start, 2rem);
+          font-size: $font-sm;
+          transition: all 0.5s;
+          cursor: pointer;
+          svg {
+            font-size: 2.2rem;
+          }
+          &:hover span {
+            transform: scale(1.1);
+          }
+          &:hover svg {
+            transform: scale(1.05);
+          }
+          &:hover {
+            background-color: rgba(128, 128, 128, 0.281);
+          }
+        }
+      }
+      .categories {
+        border-bottom: 1px solid rgba(128, 128, 128, 0.13);
+      }
+      .padLeft {
+        p {
+          padding-left: $pad-b;
+        }
+      }
+      .logout {
+        width: 100%;
+        @include flex(column, center, center);
+        padding: $pad;
+        button {
+          @include button;
+          background-color: transparent;
+          color: $p-orange;
+          text-transform: capitalize;
+        }
+      }
+    }
+  }
+  .more {
+    // width: 70%;
+    width: 100%;
+    border-radius: 5px;
+    background-color: $bg-white;
+    z-index: 2;
+    .account {
+      width: 100%;
+      @include flex(column, flex-start, flex-start, 3rem);
+      h2 {
+        width: 100%;
+        @include font($font-mh, 0.8);
+        text-transform: capitalize;
+        letter-spacing: 1.05px;
+        padding: $pad;
+        border-bottom: 1px solid rgba(128, 128, 128, 0.151);
+      }
+      .board {
+        width: 95%;
+        margin: 2rem auto;
+
+        // @include flex(row, flex-start, flex-start, 2rem);
+        // flex-wrap: wrap;
+
+        @include grid(3rem, repeat(2, 1fr));
+        .content {
+          width: 100%;
+          border: 1px solid rgba(128, 128, 128, 0.411);
+          border-radius: 3px;
+          .head {
+            width: 100%;
+            @include flex(row, center, space-between);
+            font-size: $font-smm;
+            letter-spacing: 1.05px;
+            h3 {
+              width: 100%;
+              padding: $pad;
+              border-bottom: 1px solid rgba(128, 128, 128, 0.158);
+              text-transform: uppercase;
+              @include font($font-sm, 0.7);
+            }
+            svg {
+              margin-right: $pad;
+              color: $p-orange;
+              cursor: pointer;
+              padding: 0.9rem;
+              &:hover {
+                border-radius: 50%;
+                background-color: $p-orange-light;
+              }
+            }
+          }
+          .info {
+            width: 100%;
+            padding: $pad-card;
+            @include flex(column, flex-start, flex-start, 1rem);
+            h4 {
+              font-size: $font-smm;
+              letter-spacing: 1.05px;
+            }
+            .details {
+              @include flex(column, flex-start, flex-start, 0.5rem);
+              p {
+                @include font($font-ssm, 0.6);
+                // letter-spacing: 1.05px;
+              }
+              div {
+                width: 100%;
+                margin: 0 auto;
+                @include flex(column, center, center);
+                @include font($font-smm);
+                color: rgb(38, 0, 255);
+                p {
+                  width: 100%;
+                  @include flex(row, center, flex-start, 0.5rem);
+                }
+              }
+              .news {
+                width: 100%;
+                @include flex(column, flex-start, flex-start, 2rem);
+                .text {
+                  font-size: $font-sm;
+                  color: black;
+                  opacity: 0.6;
+                }
+                button {
+                  @include buttonSetting;
+                  @include font($font-sm, 0.8);
+                  color: $p-orange;
+                  background-color: $bg-white;
+                  &:hover {
+                    background-color: $p-orange-light;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+.editInfo {
+  width: 100%;
+  .board {
+    border-bottom: 1px solid rgba(128, 128, 128, 0.315);
+    padding: 2rem;
+    @include flex(row, center, flex-start, 2rem);
+    svg {
+      font-size: $font-m;
+    }
+    h2 {
+      @include font($font-m, 0.9);
+    }
+  }
+  .formData {
+    width: 90%;
+    margin: 3rem auto;
+    // @include flex(column, flex-start, center, 4rem);
+    .layout {
+      @include grid(2rem, repeat(2, 1fr));
+      row-gap: 5rem;
+      // background-color: red;
+
+      .numberCode {
+        @include flex(row, center, flex-start, 2rem);
+        width: 100%;
+        padding-left: 2rem;
+        margin: 0 auto;
+        & p:nth-child(1) {
+          // background-color: blue;
+          width: 20%;
+          height: 4.5rem;
+          @include flex(column, flex-start, center, center);
+          h2 {
+            font-size: $font-smm;
+          }
+        }
+      }
+      select {
+        @include Input();
+        width: 100%;
+        border: none;
+        padding-left: 2rem;
+        height: 4.5rem;
+        outline: 1px solid rgba(192, 192, 192, 0.603);
+      }
+    }
+    .columnItems {
+      margin-top: 5rem;
+      @include grid(3rem, 1fr);
+    }
+    .buttoN {
+      margin-top: 3rem;
+      width: 100%;
+      border-top: 1px solid rgba(192, 192, 192, 0.39);
+      @include flex(row, center, flex-end, 2rem);
+      button {
+        margin-top: 1rem;
+        @include button();
+      }
+    }
+  }
+}
+
+.Item {
+  position: relative;
+  width: 100%;
+  input {
+    width: 100%;
+    @include Input();
+    @include font($font-smm, 0.9);
+    font-weight: normal;
+    height: 4.5rem;
+    border: none;
+    outline: 1px solid rgb(192, 192, 192);
+    padding-left: 2rem;
+    &::placeholder {
+      @include font($font-sm, 0.7);
+      text-transform: capitalize;
+    }
+    &:focus {
+      outline: none;
+      border: 1px solid $p-orange;
+    }
+  }
+  .title {
+    position: absolute;
+    top: -5%;
+    left: 4%;
+    transform: translateY(-50%);
+    display: inline-block;
+    padding: $pad-vs;
+    background-color: #fff;
+    z-index: 1;
+    color: rgba(0, 0, 0, 0.562);
+    @include font($font-ss);
+    text-transform: capitalize;
+    border-radius: 2px;
+  }
+}
+
+.accountCheck {
+  width: 100%;
+  height: 100%;
+  .neat {
+    width: 100%;
+    height: 100%;
+    h2 {
+      padding: $pad-m;
+      @include font($font-mh, 0.8);
+      border-bottom: 1px solid rgba(128, 128, 128, 0.356);
+    }
+    .ordering {
+      width: 100%;
+
+      @include flex(row, center, flex-start, 3rem);
+      border-bottom: 1px solid rgba(128, 128, 128, 0.356);
+      h3 {
+        // width: 100%;
+        text-transform: uppercase;
+        @include font($font-sm, 0.5);
+        padding: $pad-m;
+        cursor: pointer;
+      }
+    }
+    .imaging {
+      width: 100%;
+
+      .contained {
+        @include flex(column, flex-start, flex-start, 1.5rem);
+      }
+
+      padding-top: 2rem;
+
+      .contain {
+        width: 90%;
+
+        margin: 0 2rem;
+        padding: $pad;
+        @include flex(row, flex-start, flex-start, 1rem);
+        border: 1px solid rgba(128, 128, 128, 0.301);
+        border-radius: 3px;
+      }
+      .imagebox {
+        width: 25%;
+        border-radius: 3px;
+        overflow: hidden;
+        img {
+          @include fitImage();
+          border-radius: 3px;
+        }
+      }
+      .more {
+        width: 70%;
+        @include flex(row, flex-start, space-between);
+        z-index: 2;
+
+        .message {
+          @include flex(column, flex-start, flex-start, 1rem);
+          h3 {
+            font-size: $font-smm;
+          }
+          .orderId {
+            font-size: $font-sm;
+            opacity: 0.8;
+          }
+          .size {
+            @include font($font-input, 0.8);
+            span {
+              font-size: $font-sm;
+              opacity: 0.8;
+            }
+          }
+          .recieved {
+            text-transform: uppercase;
+            @include font($font-ss, 0.85);
+            letter-spacing: 1.05px;
+            color: $bg-white;
+            background-color: rgba(14, 189, 14, 0.952);
+            padding: $pad-vs;
+            border-radius: 2px;
+          }
+          .color {
+            background-color: rgba(29, 28, 28, 0.5);
+          }
+          .date {
+            @include font($font-ssm, 0.8);
+          }
+        }
+        .rate {
+          height: 100%;
+          @include flex(column, flex-start, flex-start, 2rem);
+          .order {
+            width: 100%;
+            @include flex(column, flex-start, flex-start, 0.4rem);
+            p:first-child {
+              @include font($font-sm, 0.7);
+            }
+            p:nth-child(2) {
+              width: 100%;
+              font-size: $font-ss;
+              text-transform: capitalize;
+              color: rgba(2, 105, 2, 0.993);
+            }
+          }
+        }
+        .all {
+          color: $p-orange;
+          padding: $pad-s;
+          @include font($font-sm, 0.8);
+          border-radius: 1px;
+          &:hover {
+            background-color: $p-orange-light;
+            cursor: pointer;
+          }
+        }
+      }
+    }
+    .vouchers {
+      width: 100%;
+      // height: 100%;
+      @include flex(column, center, center);
+      .center {
+        width: 100%;
+        height: 40rem;
+        @include flex(column, center, center);
+      }
+      .noItem {
+        width: 70%;
+        height: 100%;
+        @include flex(column, center, center, 2rem);
+        p:first-child {
+          width: 100%;
+          text-align: center;
+          svg {
+            text-align: center;
+            display: inline-block;
+            padding: $pad-b;
+            border-radius: 50%;
+            background-color: $color;
+            color: $p-orange;
+          }
+        }
+        p:nth-child(2) {
+          font-size: $font-m;
+        }
+        p:nth-child(3) {
+          font-size: $font-sm;
+          opacity: 0.7;
+        }
+        button {
+          @include button;
+          word-spacing: 5px;
+        }
+      }
+    }
+  }
+}
+
+.inbox {
+  width: 100%;
+  .messages {
+    width: 100%;
+    @include flex(column, flex-start, flex-start, 2rem);
+    h2 {
+      width: 100%;
+      @include font($font-m, 0.9);
+      padding: $pad;
+      border-bottom: 1px solid rgba(128, 128, 128, 0.274);
+    }
+    .inboxCover {
+      width: 100%;
+      @include flex(column, flex-start, flex-start, 1.5rem);
+    }
+    .dMore {
+      width: 95%;
+      margin: 0 auto;
+      border-radius: 5px;
+      border: 1px solid rgba(128, 128, 128, 0.322);
+      padding: $pad;
+      @include flex(column, flex-start, flex-start, 1rem);
+      .top {
+        width: 100%;
+        @include flex(row, center, space-between);
+        p {
+          @include font($font-ss, 0.6);
+          text-transform: capitalize;
+        }
+        button {
+          @include buttonLight() {
+            &:hover {
+              background-color: $p-orange-light;
+            }
+          }
+        }
+      }
+      .packaging {
+        width: 100%;
+        @include flex(column, flex-start, flex-start, 1rem);
+        p:first-child {
+          font-size: $font-smm;
+        }
+        P:last-child {
+          font-size: $font-sm;
+          opacity: 0.8;
+        }
+      }
+      .productContainer {
+        width: 70%;
+        @include flex(row, flex-start, flex-start, 1rem);
+        border-radius: 4px;
+        border: 1px solid rgba(128, 128, 128, 0.274);
+        padding: $pad;
+        div:first-child {
+          width: 18%;
+          border-radius: 3px;
+          overflow: hidden;
+          img {
+            @include fitImage();
+            border-radius: 3px;
+          }
+        }
+        div:nth-child(2) {
+          width: 70%;
+          @include flex(column, flex-start, flex-start, 0.5rem);
+          p:first-child {
+            font-size: $font-sm;
+          }
+        }
+      }
+    }
+  }
+}
+
+.newLetter {
+  width: 100%;
+  .letter {
+    width: 100%;
+    h2 {
+      width: 100%;
+      padding: $pad;
+      @include font($font-m, 0.7);
+      border: 1px solid rgba(128, 128, 128, 0.178);
+    }
+    .preference {
+      width: 95%;
+      margin: 2rem auto;
+      @include flex(column, flex-start, flex-start, 2rem);
+      h3 {
+        @include font($font-sm, 0.7);
+        letter-spacing: 1.1px;
+      }
+      div {
+        @include flex(column, flex-start, flex-start, 1rem);
+        p {
+          @include flex(row, center, flex-start, 1rem);
+          label {
+            font-size: $font-sm;
+          }
+          input[type='radio'] {
+            width: 2rem;
+            height: 2rem;
+            position: relative;
+            accent-color: $p-orange;
+            border: none;
+            &::before {
+              content: '';
+              position: absolute;
+              top: 50%;
+              left: 50%;
+              width: 100%;
+              height: 100%;
+              transform: translate(-50%, -50%);
+              padding: $pad-s;
+              border-radius: 50%;
+              z-index: -1;
+            }
+            &:hover::before {
+              background-color: $p-orange-light;
+            }
+          }
+        }
+      }
+      .box {
+        width: 100%;
+        margin: 2rem auto;
+        @include flex(row, flex-start, flex-start, 1rem);
+        input[type='checkbox'] {
+          width: 2rem;
+          height: 2rem;
+          position: relative;
+          // z-index: 2;
+          accent-color: $p-orange;
+          &::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 100%;
+            height: 100%;
+            transform: translate(-50%, -50%);
+            padding: $pad;
+            border-radius: 50%;
+            z-index: -1;
+
+            // opacity: 0;
+          }
+          &:hover::before {
+            background-color: $p-orange-light;
+          }
+        }
+        p {
+          @include flex(column, flex-start, flex-start, 0.3rem);
+          span {
+            font-size: $font-sm;
+          }
+          span:nth-child(2) {
+            color: $p-orange;
+            cursor: pointer;
+            &:hover {
+              border-bottom: 1px solid currentColor;
+            }
+          }
+        }
+      }
+      button {
+        width: 100%;
+        @include button;
+      }
+    }
+  }
+}
+
+.book {
+  width: 100%;
+  .addressing {
+    @include flex(column, flex-start, flex-start, 2rem);
+    .aBook {
+      width: 100%;
+      padding: $pad;
+      border-bottom: 1px solid rgba(128, 128, 128, 0.308);
+      @include flex(row, center, space-between);
+      h2 {
+        @include font($font-m, 0.7);
+      }
+      button {
+        @include button;
+        font-size: $font-ssm;
+      }
+    }
+    .newAddress {
+      width: 95%;
+      margin: 2rem auto;
+      @include grid(2rem, repeat(2, 1fr));
+      .fitAddress {
+        width: 100%;
+        border-radius: 5px;
+        @include flex(column, flex-start, flex-start, 0rem);
+        border: 1px solid rgba(128, 128, 128, 0.37);
+        div:first-child {
+          @include flex(column, flex-start, flex-start, 1rem);
+          width: 100%;
+          background-color: $p-orange-light;
+          margin: 0rem auto;
+          padding: $pad $pad-m;
+          h2 {
+            font-size: $font-smm;
+          }
+          .nameDetails {
+            @include flex(column, flex-start, flex-start, 0.5rem);
+            @include font($font-sm, 0.6);
+            width: 95%;
+            margin: 0 auto;
+          }
+          .default {
+            color: rgba(0, 128, 0, 0.925);
+            font-size: $font-sm;
+            margin-top: $pad;
+          }
+        }
+        .bot {
+          width: 90%;
+          margin: 0 auto;
+          @include flex(row, center, space-between);
+          padding: $pad;
+
+          p {
+            @include font($font-sm, 0.6);
+          }
+          svg {
+            font-size: 1.5rem;
+            color: $p-orange;
+          }
+        }
+      }
+    }
+  }
+}
+
+.contained {
+  @include flex(column, flex-start, flex-start, 1.5rem);
+}
+
+.contain {
+  width: 90%;
+  border: 1px solid rgba(128, 128, 128, 0.301);
+  @include flex(column, flex-start, flex-start, 1rem);
+  // background-color: yellow;
+  border-radius: 3px;
+  .deliver {
+    width: 95%;
+    margin: 1rem auto;
+    @include flex(row, center, space-between);
+    .containLeft {
+      @include flex(column, flex-start, flex-start, 1rem);
+      div {
+        @include flex(row, center, flex-start, 2rem);
+        p {
+          @include font($font-sm, 0.9);
+          color: #fff;
+          padding: $pad-vs;
+          border-radius: 3px;
+          text-transform: uppercase;
+          &:nth-child(1) {
+            background-color: rgba(0, 128, 0, 0.719);
+          }
+          &:nth-child(2) {
+            background-color: rgba(255, 0, 0, 0.733);
+          }
+        }
+      }
+      p {
+        @include font($font-smm, 0.8);
+      }
+    }
+    .containRight {
+      width: 30%;
+      button {
+        width: 100%;
+        @include button;
+        box-shadow: 0px 1px 20px rgba(0, 0, 0, 0.1);
+        color: #fff;
+      }
+    }
+  }
+}
+.headContained {
+  width: 95%;
+  margin: 0 auto;
+  // background-color: aquamarine;
+  // padding: $pad;
+
+  @include flex(row, flex-start, flex-start, 1rem);
+  // border: 1px solid rgba(128, 128, 128, 0.301);
+  border-radius: 3px;
+}
+.returnPolicy {
+  width: 95%;
+  margin: 2rem auto;
+  .policy {
+    width: 100%;
+    font-size: $font-smm;
+    @include flex(row, center, flex-start, 1rem);
+    // background-color: pink;
+    span:nth-child(1) {
+      @include flex(row, center, flex-start, 1rem);
+    }
+  }
+}
+.imagebox {
+  width: 25%;
+  border-radius: 3px;
+  overflow: hidden;
+  img {
+    @include fitImage();
+    border-radius: 3px;
+  }
+}
+.more {
+  width: 70%;
+  @include flex(row, flex-start, space-between);
+  z-index: 2;
+
+  .message {
+    @include flex(column, flex-start, flex-start, 1rem);
+    h3 {
+      font-size: $font-smm;
+    }
+    .orderId {
+      font-size: $font-sm;
+      opacity: 0.8;
+    }
+    .size {
+      @include font($font-input, 0.8);
+      span {
+        font-size: $font-sm;
+        opacity: 0.8;
+      }
+    }
+    .recieved {
+      text-transform: uppercase;
+      @include font($font-ss, 0.85);
+      letter-spacing: 1.05px;
+      color: $bg-white;
+      background-color: rgba(14, 189, 14, 0.952);
+      padding: $pad-vs;
+      border-radius: 2px;
+    }
+    .color {
+      background-color: rgba(29, 28, 28, 0.5);
+    }
+    .date {
+      @include font($font-ssm, 0.8);
+    }
+  }
+  .rate {
+    height: 100%;
+    @include flex(column, flex-start, flex-start, 2rem);
+    .order {
+      width: 100%;
+      @include flex(column, flex-start, flex-start, 0.4rem);
+      p:first-child {
+        @include font($font-sm, 0.7);
+      }
+      p:nth-child(2) {
+        width: 100%;
+        font-size: $font-ss;
+        text-transform: capitalize;
+        color: rgba(2, 105, 2, 0.993);
+      }
+    }
+  }
+  .all {
+    color: $p-orange;
+    padding: $pad-s;
+    @include font($font-sm, 0.8);
+    border-radius: 1px;
+    &:hover {
+      background-color: $p-orange-light;
+      cursor: pointer;
+    }
+  }
+}
+
+.orderDetail {
+  @include widthFull();
+  .orderHead {
+    width: 100%;
+    // margin: 2rem auto;
+    // background-color: red;
+    .header {
+      // margin: 2rem auto;
+      @include font($font-m, 0.7);
+      text-transform: capitalize;
+      @include flex(row, center, flex-start, 2rem);
+      border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+      padding: $pad-m;
+      svg {
+        opacity: 0.6;
+        cursor: pointer;
+        transition: all 0.5s;
+        &:hover {
+          opacity: 0.9;
+          color: $p-orange;
+        }
+      }
+    }
+    .containerBox {
+      width: 95%;
+      margin: 2rem auto;
+      .orderNumber {
+        width: 100%;
+        .orderMessage {
+          width: 100%;
+          @include flex(column, flex-start, flex-start, 1rem);
+          h3 {
+            @include font($font-smm, 0.75);
+          }
+          .howMany {
+            @include flex(column, flex-start, flex-start, 0.3rem);
+            p {
+              font-size: $font-smm;
+              opacity: 0.6;
+              // @include font($font-sm, 0.6);
+            }
+          }
+        }
+        .itemOrder {
+          margin: 3rem auto;
+          @include flex(column, flex-start, flex-start, 0rem);
+          .heading {
+            width: 100%;
+            padding: $pad-m;
+            @include font($font-smm, 0.8);
+            text-transform: uppercase;
+            border-top: 1px solid rgba(0, 0, 0, 0.2);
+          }
+        }
+        .paymentMethod {
+          width: 100%;
+          @include grid(2rem, repeat(2, 1fr));
+          .payInfo1 {
+            width: 100%;
+            border: 1px solid rgba(0, 0, 0, 0.2);
+            border-radius: 7px;
+
+            @include flex(column, flex-start, flex-start, 2rem);
+            .payHead {
+              width: 100%;
+              padding: $pad-m;
+              // @include font($font-m, 0.7);
+              font-size: $font-smm;
+              font-weight: bold;
+              opacity: 0.85;
+              text-transform: uppercase;
+              border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+            }
+            .parentInfoBoard {
+              width: 90%;
+              margin: 2rem auto;
+              @include flex(column, flex-start, flex-start, 3rem);
+              .headerContent {
+                @include flex(column, flex-start, flex-start, 1rem);
+                h3 {
+                  @include font($font-smm, 0.8);
+                }
+                p {
+                  font-size: $font-sm;
+                  opacity: 0.7;
+                  .arrival,
+                  span > span {
+                    @include font($font-smm);
+                  }
+                }
+                a {
+                  display: inline-block;
+                }
+                a:hover {
+                  display: inline;
+                  text-decoration: underline;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,435 @@
+@use '../../Sass/abstract/mixin' as *;
+@use '../../Sass/base/color' as *;
+@use '../../Sass/base/typography' as *;
+
+.headContain {
+  width: 100%;
+  @include flex(column, flex-start, flex-start, 8.5rem);
+  .headContent {
+    background-color: #f39c1a8c;
+    width: 100%;
+    // height: 30vh;
+  }
+  .Main {
+    width: 90%;
+    margin: 0 auto;
+    @include flex(column, flex-start, flex-start, 2rem);
+  }
+}
+.help {
+  width: 90%;
+  // background-color: red;
+  margin: 0 auto;
+  padding: $pad-m 0;
+  height: 30vh;
+  position: relative;
+  @include flex(column, flex-start, flex-start);
+  .head {
+    width: 100%;
+    @include flex(column, flex/flex-start, flex-start, 1rem);
+    p {
+      @include font($font-sm, 0.7);
+    }
+    h2 {
+      @include font($font-m, 0.8);
+    }
+  }
+  .actions {
+    width: 100%;
+    // background-color: blue;
+    position: absolute;
+    bottom: -60%;
+    transform: translateY(-50%);
+
+    // flex-wrap: wrap;
+    @include grid(2rem, repeat(5, 1fr));
+    .helpOder {
+      background-color: $bg-white;
+      position: relative;
+      // overflow-y: hidden;
+      @include flex(row, center, flex-start, 2rem);
+      padding: $pad-b $pad;
+      border-radius: 5px;
+      cursor: pointer;
+      span {
+        width: 70%;
+        display: inline-block;
+        @include font($font-smm, 0.8);
+        text-transform: capitalize;
+      }
+      p {
+        // width: 40%;
+        z-index: 2;
+        svg {
+          font-size: 4rem;
+        }
+      }
+      &::after {
+        content: '';
+        position: absolute;
+        height: 80%;
+        width: 20%;
+        right: 0;
+        top: 20%;
+        z-index: 1;
+        background-color: $p-orange-light-high;
+      }
+    }
+  }
+}
+
+.gridContainer {
+  width: 100%;
+  margin: 0 auto;
+  @include grid(2rem, 1fr 3fr);
+  .helpContent {
+    width: 100%;
+    height: fit-content;
+    background-color: $bg-white;
+    border-radius: 5px;
+    border: 1px solid rgba(0, 0, 0, 0.205);
+  }
+  .command {
+    @include flex(row, center, space-between);
+    // border-bottom: 1px solid rgba(0, 0, 0, 0.205);
+    cursor: pointer;
+    &:not(:last-child) {
+      border-bottom: 1px solid rgba(0, 0, 0, 0.205);
+    }
+    p {
+      @include flex(row, center, flex-start, 1rem);
+      padding: $pad-m;
+      @include font($font-smm);
+      font-weight: bolder;
+      text-transform: capitalize;
+      svg {
+        padding-right: $pad;
+        font-size: $font-m;
+      }
+    }
+    svg {
+      padding-right: $pad;
+      font-size: $font-ssm;
+    }
+    // p,
+    // svg {
+    //   display: inline-block;
+    //   padding: $pad;
+    // }
+  }
+}
+.commandOpen {
+  width: 100%;
+  height: fit-content;
+  border-radius: 5px;
+  background-color: $bg-white;
+  .showContent {
+    width: 98%;
+    margin: 1rem auto;
+    border: 1px solid rgba(0, 0, 0, 0.37);
+    border-radius: 4px;
+    @include flex(column, flex-start, flex-start, 1rem);
+  }
+  .eachData {
+    width: 100%;
+    @include flex(column, flex-start, flex-start, 1rem);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.308);
+    padding: $pad-m;
+    a {
+      display: inline-block;
+      text-decoration: underline;
+      @include font($font-ss, 0.9);
+    }
+    .messaging {
+      width: 100%;
+      @include flex(column, flex-start, flex-start, 2rem);
+      .textData {
+        width: 100%;
+        @include flex(row, center, space-between);
+        h2 {
+          @include font($font-smm, 0.8);
+        }
+        & h2:not(:last-child) {
+          margin-bottom: 1rem;
+        }
+        svg {
+          font-size: $font-sm;
+          cursor: pointer;
+        }
+      }
+      .more {
+        width: 98%;
+        margin: 0 auto;
+        @include flex(column, flex-start, flex-start, 1rem);
+        h3,
+        p {
+          font-size: $font-smm;
+        }
+        p {
+          margin-top: 2rem;
+        }
+        .list {
+          width: 90%;
+          margin: 1.5rem auto;
+          @include flex(column, flex-start, flex-start, 1rem);
+          li {
+            font-size: $font-smm;
+            span {
+              @include font($font-smm, 0.9);
+            }
+          }
+        }
+        span {
+          display: inline-block;
+          @include font($font-smm, 0.9);
+        }
+      }
+    }
+  }
+}
+.agents {
+  width: 100%;
+  @include font($font-smm, 0.8);
+  margin: 2rem auto;
+  @include flex(column, flex-start, flex-start, 2rem);
+  .talks {
+    width: 100%;
+    @include grid(2rem, repeat(2, 1fr));
+    .connect {
+      width: 100%;
+      background-color: $bg-white;
+      border-radius: 5px;
+      padding: $pad-m;
+      @include flex(row, center, flex-start, 1rem);
+      .addJumiaIcon {
+        position: relative;
+        svg {
+          font-size: $font-b;
+        }
+        .absolute {
+          position: absolute;
+          font-size: $font-ssm;
+          padding: 0.3rem;
+          color: $p-orange;
+          background-color: #fff;
+          border-radius: 50%;
+        }
+      }
+      .talk {
+        @include flex(column, flex-start, flex-start, 0.5rem);
+        span:first-child {
+          @include font($font-m, 0.9);
+        }
+        span:nth-child(2) {
+          font-size: $font-smm;
+        }
+      }
+    }
+  }
+}
+
+.placeContainer {
+  width: 100%;
+  .placeContent {
+    width: 95%;
+    margin: 2rem auto;
+    .placeVideo {
+      width: 100%;
+      @include flex(column, flex-start, flex-start, 2rem);
+      h2 {
+        @include font($font-mh, 0.95);
+      }
+      .videoContainer {
+        width: 60%;
+        height: 40rem;
+        border-radius: 10px;
+        overflow: hidden;
+        // filter: drop-shadow(1px 5px 20px rgba(0, 0, 0, 0.5));
+        box-shadow: 1px 5px 20px rgba(0, 0, 0, 0.2);
+        .video {
+          @include fitImage();
+          object-fit: contain;
+          border-radius: 10px;
+        }
+      }
+    }
+    .orderSteps {
+      width: 100%;
+      margin: 4rem auto;
+      @include flex(column, flex-start, flex-start, 1rem);
+      .eachStep {
+        width: 100%;
+        @include flex(column, flex-start, flex-start, 0.5rem);
+        h2 {
+          @include font($font-m, 0.8);
+        }
+        ul {
+          width: 95%;
+          margin: 0.2rem auto;
+          @include flex(column, flex-start, flex-start, 0.3rem);
+          li {
+            font-size: $font-smm;
+          }
+        }
+        .orderImage {
+          width: 60%;
+          img {
+            @include fitImage();
+          }
+        }
+      }
+      .lastMessage {
+        @include flex(column, flex-start, flex-start, 2rem);
+        margin: 3rem auto;
+        p {
+          font-size: $font-smm;
+        }
+      }
+    }
+  }
+}
+
+.payforyourorder {
+  width: 100%;
+  border-radius: 7px;
+  .yourOrder {
+    width: 95%;
+    margin: 2rem auto;
+    @include flex(column, flex-start, flex-start, 2rem);
+    .yourOrderMessage {
+      width: 100%;
+      @include flex(column, flex-start, flex-start, 2rem);
+      h2 {
+        @include font($font-mh, 0.9);
+      }
+      p {
+        font-size: $font-smm;
+      }
+      ul {
+        width: 90%;
+        margin: 0 auto;
+        @include flex(column, flex-start, flex-start, 0.5rem);
+        li {
+          width: 100%;
+          font-size: $font-smm;
+        }
+      }
+    }
+  }
+}
+.cancelyourOrder {
+  width: 100%;
+  background-color: $bg-white;
+  border-radius: 7px;
+  .cancelContain {
+    width: 95%;
+    margin: 2rem auto;
+    @include flex(column, flex-start, flex-start, 2rem);
+    h2 {
+      @include font($font-m, 0.95);
+    }
+    p {
+      width: 100%;
+      font-size: $font-smm;
+      opacity: 0.9;
+      // @include font($font-smm, 0.8);
+      span {
+        @include font($font-smm, 0.9);
+      }
+    }
+    ul {
+      width: 90%;
+      margin: 0 auto;
+      @include flex(column, flex-start, flex-start, 1.5rem);
+      li {
+        font-size: $font-smm;
+        opacity: 0.9;
+        // @include font($font-smm, 0.8);
+        span {
+          @include font($font-smm, 0.9);
+        }
+      }
+    }
+  }
+}
+
+.returnOrdering {
+  width: 100%;
+  background-color: $bg-white;
+  border-radius: 7px;
+  .contentOrder {
+    width: 95%;
+    margin: 2rem auto;
+    .headContents {
+      width: 100%;
+      @include flex(column, flex-start, flex-start, 2rem);
+      h2 {
+        @include font($font-mh, 0.8);
+        // text-transform: capitalize;
+      }
+      .videoContainer {
+        width: 60%;
+        height: 40rem;
+        box-shadow: 1px 5px 20px rgba(0, 0, 0, 0.205);
+        border-radius: 5px;
+        video,
+        source {
+          @include fitImage();
+          object-fit: contain;
+          border-radius: 5px;
+        }
+      }
+      p {
+        width: 100%;
+        font-size: $font-smm;
+        opacity: 0.7;
+      }
+      .mainText {
+        @include font($font-m, 0.9);
+      }
+      ul {
+        width: 90%;
+        margin: 0 auto;
+        li {
+          @include font($font-smm, 0.7);
+        }
+      }
+      .steps {
+        width: 100%;
+        @include flex(column, flex-start, flex-start, 0.2rem);
+        p {
+          width: 100%;
+          @include font($font-smm, 0.7);
+          span {
+            color: black;
+          }
+        }
+      }
+    }
+  }
+}
+
+b {
+  @include font($font-smm, 0.8);
+}
+
+table {
+  width: 90%;
+  margin: 2rem auto;
+  tr {
+    width: 100%;
+    td {
+      @include font($font-sm, 0.6);
+      padding: $pad;
+    }
+  }
+  .bold {
+    @include font($font-sm, 0.9);
+  }
+}
+
+table,
+td {
+  border: 1px solid rgba(0, 0, 0, 0.5);
+  border-collapse: collapse;
+}

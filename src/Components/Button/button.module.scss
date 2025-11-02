@@ -1,0 +1,15 @@
+@use '../../Sass/abstract/mixin' as *;
+@use '../../Sass/base/typography' as *;
+@use '../../Sass/components/button' as *;
+
+.count {
+  // width: 100%;
+  @include flex(row, center, flex-start, 2rem);
+  button {
+    @include button;
+    cursor: pointer;
+  }
+  span {
+    @include font($font-sm, 0.9);
+  }
+}

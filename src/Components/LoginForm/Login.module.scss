@@ -1,0 +1,140 @@
+@use '../../Sass/abstract/mixin' as *;
+@use '../../Sass/base/typography' as *;
+@use '../../Sass/base/color' as *;
+@use '../../Sass/components/button' as *;
+@use '../../Sass/components/input.' as *;
+
+.container {
+  width: 100%;
+  height: 100vh;
+  cursor: auto;
+  @include flex(column, center, center);
+  .contentForm {
+    width: 30%;
+    @include flex(column, flex-start, flex-start, 2rem);
+
+    .logo {
+      width: 100%;
+      text-align: center;
+      svg {
+        font-size: $font-b;
+        padding: $pad-s;
+        background-color: $p-orange;
+        color: $bg-white;
+        border-radius: 50%;
+      }
+    }
+    .contain {
+      width: 100%;
+      @include flex(column, flex-start, flex-start, 2rem);
+      h2 {
+        width: 100%;
+        text-align: center;
+        @include font($font-m, 0.9);
+      }
+      p {
+        width: 100%;
+        text-align: center;
+        font-size: $font-sm;
+        opacity: 0.8;
+      }
+      .form {
+        width: 100%;
+        @include flex(column, flex-start, flex-start, 3rem);
+        // margin-bottom: 0.5rem;
+        .codeBox {
+          width: 70%;
+          margin: 0 auto;
+          @include grid(2rem, repeat(4, 1fr));
+          input {
+            text-align: center;
+            width: 7rem;
+            height: 5rem;
+            font-size: $font-m;
+          }
+        }
+        .password {
+          @include widthRelative();
+          svg {
+            @include absoluteText();
+            color: $f-bg-tint;
+          }
+        }
+        .email {
+          @include widthRelative();
+          span {
+            @include absoluteText();
+            color: $p-orange;
+          }
+        }
+        input,
+        button {
+          width: 100%;
+          border-radius: 5px;
+        }
+        input {
+          @include Input;
+          padding-left: 2rem;
+          padding-right: 2rem;
+        }
+        button {
+          @include button;
+        }
+      }
+      .terms {
+        width: 100%;
+        text-align: center;
+        span {
+          @include font($font-sm, 0.9);
+        }
+        a {
+          font-size: $font-ss;
+          color: $p-orange;
+          &:hover {
+            text-decoration: underline;
+          }
+        }
+      }
+      .otherways {
+        width: 100%;
+        @include flex(column, flex-start, flex-start, 2rem);
+        div {
+          width: 100%;
+        }
+        button {
+          width: 100%;
+          @include button;
+          @include flex(row, center, flex-start, 10rem);
+          text-align: center;
+          color: #000;
+          svg {
+            font-size: $font-m;
+          }
+          span {
+            width: 2rem;
+            img {
+              @include fitImage();
+            }
+          }
+        }
+      }
+      .futher {
+        font-size: $font-sm;
+        opacity: 0.6;
+      }
+      .jumia {
+        width: 100%;
+        text-align: center;
+        @include flex(row, center, center, 0.5rem);
+        text-transform: uppercase;
+        @include font($font-smm, 0.9);
+        svg {
+          padding: $pad-vs;
+          color: $bg-white;
+          background: $p-orange;
+          border-radius: 50%;
+        }
+      }
+    }
+  }
+}

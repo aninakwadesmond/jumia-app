@@ -1,0 +1,65 @@
+@use '../../Sass/base/color' as *;
+@use '../../Sass/base/typography' as *;
+@use '../../Sass/components/button' as *;
+@use '../../Sass/abstract/mixin' as *;
+.containerBox {
+  width: 80%;
+  margin: 2rem auto;
+  @include flex(column, center, center);
+  background-color: $bg-white;
+  box-shadow: 1px 5px 20px rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+
+  .content {
+    width: 40%;
+    @include flex(column, flex-start, flex-start, 4rem);
+    margin: 3rem auto;
+    .message {
+      width: 100%;
+      @include flex(column, flex-start, flex-start, 2rem);
+      .cover {
+        // width: 100%;
+      }
+      .shoppingContainer {
+        width: 20%;
+        margin: 0 auto;
+        text-align: center;
+        position: relative;
+        padding: $pad-s;
+        border-radius: 50%;
+        background-color: $b-silver;
+        img {
+          @include fitImage;
+          // border-radius: 50%;
+          padding: $pad;
+        }
+        svg {
+          font-size: $font-sm;
+          padding: $pad-vs;
+          background-color: $b-silver;
+          color: $p-orange;
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          transform: translate(-50%, -50%);
+          border-radius: 50%;
+        }
+      }
+      h4 {
+        width: 100%;
+        @include font($font-smm, 0.9);
+        text-align: center;
+      }
+      span {
+        width: 100%;
+        text-align: center;
+        font-size: $font-ss;
+      }
+    }
+    .button {
+      // width: 70%;
+      margin: 0 auto;
+      @include button;
+    }
+  }
+}

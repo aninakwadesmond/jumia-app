@@ -1,0 +1,110 @@
+@use '../../Sass/abstract/mixin' as *;
+@use '../../Sass/base/typography' as *;
+@use '../../Sass/base/color' as *;
+
+.manage {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  @include flex(column, center, center);
+  .account {
+    width: 90%;
+    margin: 0 auto;
+    @include flex(column, flex-start, flex-start, 2rem);
+    .header {
+      width: 100%;
+      @include flex(column, center, center);
+      a {
+        width: 100%;
+        text-align: center;
+        svg {
+          font-size: $font-h;
+          padding: $pad-s;
+          color: $bg-white;
+          background-color: $p-orange-tint;
+          border-radius: 50%;
+          transition: all 0.7s;
+          &:hover {
+            background-color: $p-orange;
+          }
+        }
+      }
+      p {
+        @include font($font-m, 0.7);
+      }
+    }
+    .actions {
+      width: 100%;
+      @include flex(row, flex-start, flex-start, 2rem);
+      .box {
+        width: 30%;
+        background-color: $bg-white;
+        border-radius: 4px;
+        box-shadow: 1px 5px 20px rgba(128, 128, 128, 0.541);
+        .boxContent {
+          width: 100%;
+          @include flex(column, flex-start, flex-start, 1rem);
+          .accountProfile {
+            width: 100%;
+            @include flex(row, center, flex-start, 1rem);
+            padding: $pad;
+            border-bottom: 1px solid rgba(128, 128, 128, 0.205);
+            box-shadow: -1px -2px 20px rgba(128, 128, 128, 0.445);
+            svg {
+              display: inline-block;
+              font-size: $font-smm;
+              padding: $pad-s;
+              border-radius: 50%;
+              background-color: $color;
+            }
+            p {
+              @include font($font-smm, 0.7);
+              text-transform: capitalize;
+            }
+          }
+          .accountLinks {
+            width: 100%;
+
+            @include font($font-smm, 0.8);
+            @include flex(column, flex-start, flex-start, 3rem);
+            a {
+              width: 100%;
+              padding: $pad;
+              display: block;
+              padding-bottom: $pad-m;
+              text-transform: capitalize;
+              &:not(:last-child) {
+                border-bottom: 1px solid rgba(128, 128, 128, 0.349);
+              }
+              &:hover {
+                background-color: rgba(128, 128, 128, 0.493);
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+.button {
+  position: absolute;
+  bottom: 2%;
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: 100%;
+  @include flex(column, center, center);
+  p {
+    @include flex(row, center, center, 1rem);
+    @include font($font-mh, 0.8);
+    text-transform: uppercase;
+    svg {
+      display: block;
+      padding: $pad-s;
+      color: $bg-white;
+      background-color: $p-orange-tint;
+      font-size: 2rem;
+      border-radius: 50%;
+    }
+  }
+}

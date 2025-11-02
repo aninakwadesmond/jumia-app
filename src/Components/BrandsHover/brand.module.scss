@@ -1,0 +1,43 @@
+@use '../../Sass/abstract/mixin' as *;
+@use '../../Sass/base/typography' as *;
+@use '../../Sass/base/color' as *;
+
+.contentHover {
+  @include fill();
+  position: relative;
+  // background-color: red;
+  border-left: 1px solid black;
+
+  .brands {
+    position: absolute;
+    left: -2rem;
+    width: 103%;
+    height: 100%;
+    background-color: $color;
+    @include flex(row, flex-start, flex-start, 4rem);
+    .branding {
+      width: 95%;
+      margin: 1.2rem auto;
+      @include flex(row, center, flex-start, 7rem);
+      row-gap: 3rem;
+      flex-wrap: wrap;
+    }
+    .brand {
+      @include flex(column, flex-start, flex-start, 1rem);
+      h3 {
+        @include font($font-sm, 0.6rem);
+        padding-bottom: $pad-s;
+        border-bottom: 1px solid silver;
+      }
+      div {
+        @include flex(column, flex-start, flex-start, 0.3rem);
+
+        span {
+          text-transform: capitalize;
+          letter-spacing: 1.1px;
+          font-size: $font-ss;
+        }
+      }
+    }
+  }
+}

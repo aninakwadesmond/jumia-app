@@ -1,0 +1,147 @@
+@use '../../Sass/base/typography' as *;
+@use '../../Sass/base/color' as *;
+@use '../../Sass/abstract/mixin' as *;
+@use '../../Sass/components/button' as *;
+
+.reviews {
+  width: 100%;
+  background-color: $bg-white;
+  border-radius: 5px;
+  .container {
+    width: 95%;
+    margin: 2rem auto;
+    @include flex(column, flex-start, flex-start, 2rem);
+    // background-color: blue;
+  }
+  .very {
+    width: 100%;
+    @include flex(row, center, space-between);
+    padding-bottom: $pad;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.356);
+    text-transform: capitalize;
+    h2 {
+      @include font($font-m, 0.8);
+    }
+    button {
+      @include buttonSetting;
+
+      color: $p-orange;
+
+      svg {
+        font-size: $font-ss;
+      }
+      &:hover {
+        background-color: $p-orange-light;
+      }
+    }
+  }
+  .comment {
+    width: 100%;
+    @include grid(4rem, 1fr 2fr);
+    .ratings {
+      @include flex(column, flex-start, flex-start, 1.5rem);
+      h3 {
+        @include font($font-sm, 0.8);
+        text-transform: uppercase;
+      }
+      .value {
+        width: 100%;
+        background-color: rgba(212, 211, 211, 0.384);
+        border-radius: 3px;
+        box-shadow: -1px 2px 20px rgba(0, 0, 0, 0.1);
+        @include flex(column, center, center);
+        align-content: center;
+        .count {
+          // width: 100%;
+          margin: 2rem auto;
+          @include flex(column, flex-start, flex-start, 1rem);
+          h1 {
+            width: 100%;
+            text-align: center;
+            @include font($font-h, 0.9);
+            color: $p-orange-tint;
+            span {
+              @include font($font-h, 0.9);
+              color: $p-orange;
+            }
+          }
+          p {
+            font-size: $font-sm;
+            letter-spacing: 1.1px;
+          }
+        }
+      }
+      .verifiedRating {
+        width: 100%;
+        @include flex(column, flex-start, flex-start, 0.2rem);
+      }
+      .votes {
+        width: 100%;
+        .vote {
+          width: 100%;
+          @include flex(row, center, flex-start, 1rem);
+          @include font($font-ss);
+
+          & span:nth-child(2) {
+            color: $p-orange;
+            @include font($font-sm, 0.8);
+          }
+          .measure {
+            width: 50%;
+            border-radius: 5px;
+            height: 0.7rem;
+            background-color: $color;
+            p {
+              width: 20%;
+              height: 100%;
+              background: $p-orange;
+              border-radius: 5px;
+            }
+          }
+        }
+      }
+    }
+    .message {
+      width: 100%;
+      .content {
+        width: 100%;
+        @include flex(column, flex-start, flex-start, 2rem);
+        // letter-spacing: 1.1px;
+        h2 {
+          width: 100%;
+          text-transform: uppercase;
+          @include font($font-m, 0.7);
+        }
+        .text {
+          text-transform: uppercase;
+          letter-spacing: 1.1px;
+          @include font($font-sm, 0.85);
+        }
+        .word {
+          font-size: $font-ss;
+          text-transform: capitalize;
+          letter-spacing: 1.05px;
+        }
+        .date {
+          width: 100%;
+          @include flex(row, center, space-between);
+          & p:first-child {
+            @include flex(row, center, flex-start, 2rem);
+            @include font($font-sm, 0.5);
+          }
+          .checked {
+            @include flex(row, center, flex-start, 1rem);
+            color: green;
+            @include font($font-sm, 0.9);
+          }
+        }
+      }
+    }
+  }
+}
+
+.stars {
+  font-size: 2rem;
+  @include flex(row, center, flex-start, 0.2rem);
+  color: $p-orange-tint;
+}
